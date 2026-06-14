@@ -1,0 +1,9 @@
+# Extra packages needed only for training and evaluation (not for serving).
+# Install these on the GPU box on top of requirements.txt:
+#   pip install -r requirements.txt -r requirements-train.txt
+transformers
+torch
+datasets
+scikit-learn
+pandas
+accelerate

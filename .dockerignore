@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+train_checkpoints/
+metrics.json
+# Generated ONNX files rebuild on first run, no need to ship them.
+*.onnx
+*.onnx.data
+*.data
+# Keep app/model/ (the fine-tuned weights) - it is needed in the image.

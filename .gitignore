@@ -1,0 +1,9 @@
+__pycache__/
+app/__pycache__/
+data/__pycache__/
+data/jigsaw_*.csv
+app/model/model.safetensors
+app/model/training_args.bin
+app/model.onnx
+app/model_quant.onnx
+app/train_checkpoints/

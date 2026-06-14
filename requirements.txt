@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+onnx
+onnxruntime
+onnxscript
+torch
+numpy
+pydantic

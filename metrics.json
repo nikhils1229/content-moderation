@@ -1,0 +1,39 @@
+{
+  "num_test_samples": 39571,
+  "threshold": 0.8,
+  "micro_precision": 0.9242,
+  "micro_recall": 0.5819,
+  "micro_f1": 0.7142,
+  "per_label": {
+    "toxic": {
+      "precision": 0.9446,
+      "recall": 0.6836,
+      "f1": 0.7932
+    },
+    "severe_toxic": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "obscene": {
+      "precision": 0.9163,
+      "recall": 0.7017,
+      "f1": 0.7947
+    },
+    "threat": {
+      "precision": 0.8571,
+      "recall": 0.0472,
+      "f1": 0.0896
+    },
+    "insult": {
+      "precision": 0.8921,
+      "recall": 0.487,
+      "f1": 0.6301
+    },
+    "identity_hate": {
+      "precision": 0.7879,
+      "recall": 0.1436,
+      "f1": 0.243
+    }
+  }
+}
